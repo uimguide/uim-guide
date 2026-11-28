@@ -6,7 +6,7 @@ A step-by-step progression guide for **Old School RuneScape Ultimate Ironman**, 
 
 ## Purpose
 
-Most Ultimate Ironman routes assume you can use a bank. This guide does not. It is built around comfort and safety:
+An Ultimate Ironman can't use a bank, so every step here is planned around a 28-slot inventory, worn gear, storage unlocks and planned deaths. The route is built around comfort and safety:
 
 - No tick manipulation outside the fast track in Chapter 4.
 - The fewest trips, inventory slots and risky deaths.
@@ -20,10 +20,10 @@ The early route is an independent rewrite for Ultimate Ironman, inspired by the 
 |---|---|---|
 | 1 | Tutorial Island to Desert Treasure | 321 |
 | 2 | The long quest blocks to Song of the Elves | 305 |
-| 3 | Song of the Elves to the quest cape | 134 |
-| 4 | The quest cape to the max cape | 31 |
+| 3 | Song of the Elves to the quest cape | 133 |
+| 4 | The quest cape to the max cape | 32 |
 
-Each chapter is split into blocks. Every block lists its steps and the wiki pages it relies on, and Chapter 4 offers a fast track and an easier option for each skill block.
+Each chapter is split into blocks. Every block walks through its steps in play order and links the wiki pages it relies on, and Chapter 4 offers a fast track and an easier option for each skill block.
 
 ## Site features
 
@@ -36,9 +36,13 @@ Each chapter is split into blocks. Every block lists its steps and the wiki page
 
 ## Accuracy and sources
 
-Mechanics are checked against the [Old School RuneScape Wiki](https://oldschool.runescape.wiki/), and every block links the wiki pages it relies on. The links were last checked on 23 November 2026.
+Mechanics are checked against the [Old School RuneScape Wiki](https://oldschool.runescape.wiki/), and every block links the wiki pages it relies on. The guide was last updated on 28 November 2026, and [CHANGELOG.md](CHANGELOG.md) lists what changed.
 
-A few points still need checking in game, such as Mastering Mixology hopper behaviour after logout and barrage XP per damage. Reports from playing the guide are welcome.
+The text was drafted with AI assistance and checked against the wiki. Notes from people who actually play the route are what make it better.
+
+## Reporting problems and play notes
+
+The game keeps changing, so if a step no longer matches what you see, trust the linked wiki page and [open an issue](https://github.com/uimguide/uim-guide/issues/new/choose). There are two forms: **A step doesn't match the game**, for a specific error, and **Play notes for a section**, for how a stretch of the route went when you played it.
 
 ## Running it locally
 
