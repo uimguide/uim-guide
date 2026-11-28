@@ -38,11 +38,7 @@ Each chapter is split into blocks. Every block walks through its steps in play o
 
 Mechanics are checked against the [Old School RuneScape Wiki](https://oldschool.runescape.wiki/), and every block links the wiki pages it relies on. The guide was last updated on 28 November 2026, and [CHANGELOG.md](CHANGELOG.md) lists what changed.
 
-The text was drafted with AI assistance and checked against the wiki. Notes from people who actually play the route are what make it better.
-
-## Reporting problems and play notes
-
-The game keeps changing, so if a step no longer matches what you see, trust the linked wiki page and [open an issue](https://github.com/uimguide/uim-guide/issues/new/choose). There are two forms: **A step doesn't match the game**, for a specific error, and **Play notes for a section**, for how a stretch of the route went when you played it.
+The text was drafted with AI assistance and checked against the wiki. The game keeps changing, so if a step no longer matches what you see, trust the linked wiki page.
 
 ## Running it locally
 
