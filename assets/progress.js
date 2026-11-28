@@ -11,13 +11,16 @@
       var m=id.match(/^([^-]+)-[cx]\d+-(.*)$/);
       if(m){var k=m[1]+'|'+m[2]; (bySlug[k]=bySlug[k]||[]).push(id);}
     });
+    var REN={'ch3|uim-gold-to-86-smithing': 'ch3|smithing-to-86-at-the-giants', 'ch4|smithing-to-99-with-uim-gold': 'ch4|smithing-to-99-at-the-giants'};
     var used={};
+    function num(x){var m=x.match(/-[cx](\d+)-/); return m?+m[1]:0;}
+    done.forEach(function(id){if(ids[id]){used[id]=1;}});
     Array.from(done).forEach(function(id){
-      if(ids[id]){used[id]=1; return;}
+      if(ids[id]){return;}
       var m=id.match(/^([^-]+)-[cx]\d+-(.*)$/); if(!m||m[1]!==CH){return;}
-      var cands=(bySlug[m[1]+'|'+m[2]]||[]).filter(function(c){return !done.has(c)&&!used[c];});
+      var sk=m[1]+'|'+m[2]; sk=REN[sk]||sk; var cands=(bySlug[sk]||[]).filter(function(c){return !done.has(c)&&!used[c];});
       done.delete(id); changed=true;
-      if(cands.length){done.add(cands[0]); used[cands[0]]=1;}
+      if(cands.length){var n=num(id); cands.sort(function(x,y){return Math.abs(num(x)-n)-Math.abs(num(y)-n);}); done.add(cands[0]); used[cands[0]]=1;}
     });
     if(changed){save();}
   })();
