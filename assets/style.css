@@ -921,17 +921,45 @@ body{font-size:1rem;line-height:1.65}
 /* the skip link sits off-screen until focused; hide its shadow so it doesn't smudge the top corner */
 .skip:not(:focus){box-shadow:none;border-color:transparent}
 .toc-sec summary a.active{background:transparent}
-/* wide screens: keep the column centred and let it grow with the screen; the type grows with it so lines stay under about 100 characters */
+/* wide screens: centre the contents and the text together as one unit, so the sidebar sits next to the text;
+   the text grows a little and the sidebar grows with it */
 @media (min-width:1440px){
-  :root{--measure:48rem;--wide:48rem}
+  :root{--measure:46rem;--wide:46rem;--side-w:18.5rem}
   body{font-size:1.0625rem}
-  .tbl{width:auto;margin-left:-3rem;margin-right:-3rem}
+  .layout{max-width:calc(var(--side-w) + var(--measure) + 10rem);margin:0 auto}
+  .sidebar{border-left:1px solid var(--border)}
+  .toc-sec summary{font-size:.9375rem}
+  .toc-sec li{font-size:.875rem}
+  .side-title{font-size:.75rem}
+  .tbl{width:auto;margin-left:-2rem;margin-right:-2rem}
+  /* line the top bar and chapter tabs up with the centred contents and text */
+  .topbar,.chapbar{padding-left:max(24px,calc((100% - (var(--side-w) + var(--measure) + 10rem)) / 2));padding-right:max(24px,calc((100% - (var(--side-w) + var(--measure) + 10rem)) / 2))}
+  /* notes, cards and tables follow the larger body text */
+  .rcard,.qcard,.panel{font-size:.94em}
+  table{font-size:.9em}
 }
 @media (min-width:1800px){
-  :root{--measure:54rem;--wide:54rem}
-  body{font-size:1.1875rem}
+  :root{--measure:50rem;--wide:50rem;--side-w:19.5rem}
+  body{font-size:1.125rem}
+  .toc-sec summary{font-size:1rem}
+  .toc-sec li{font-size:.9375rem}
 }
-@media (min-width:2400px){
-  :root{--measure:62rem;--wide:62rem}
-  body{font-size:1.3125rem}
+/* right rail: the steps of the block in view, shown only where there is room for it */
+.rail{display:none}
+@media (min-width:1600px){
+  :root{--rail-w:15rem}
+  .layout{max-width:calc(var(--side-w) + var(--measure) + 10rem + var(--rail-w))}
+  .topbar,.chapbar{padding-left:max(24px,calc((100% - (var(--side-w) + var(--measure) + 10rem + var(--rail-w))) / 2));padding-right:max(24px,calc((100% - (var(--side-w) + var(--measure) + 10rem + var(--rail-w))) / 2))}
+  .rail{display:block;position:sticky;top:var(--topbar-h);flex:0 0 var(--rail-w);width:var(--rail-w);max-height:calc(100vh - var(--topbar-h));max-height:calc(100dvh - var(--topbar-h));overflow:auto;padding:32px 8px 48px 0;scrollbar-width:thin}
+  .rail[hidden]{display:block;visibility:hidden}
+  .rail-title{margin:0 0 6px;font:600 .6875rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .rail-block{display:block;margin:0 0 10px;font:600 .9375rem/1.4 var(--sans);color:var(--text-strong);text-decoration:none}
+  .rail-block:hover{color:var(--accent-2)}
+  .rail-steps{list-style:none;margin:0;padding:0 0 0 10px;border-left:1px solid var(--border)}
+  .rail-steps li{margin:0}
+  .rail-steps a{display:block;margin-left:-11px;padding:4px 8px 4px 10px;border-left:2px solid transparent;font-size:.875rem;line-height:1.45;color:var(--muted);text-decoration:none}
+  .rail-steps a:hover{color:var(--text-strong)}
+  .rail-steps a.active{border-left-color:var(--rule);color:var(--text-strong);font-weight:600}
+  .rail-steps a.is-done,.rail-block.is-done{text-decoration:line-through;opacity:.6}
+  .hiding-done .rail-steps a.is-done{display:none}
 }
