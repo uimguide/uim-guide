@@ -19,7 +19,7 @@ The early route is an independent rewrite for Ultimate Ironman, inspired by the 
 | Chapter | Covers | Tasks |
 |---|---|---|
 | 1 | Tutorial Island to Desert Treasure | 319 |
-| 2 | The long quest blocks to Song of the Elves | 302 |
+| 2 | The long quest blocks to Song of the Elves | 301 |
 | 3 | Song of the Elves to the quest cape | 129 |
 | 4 | The quest cape to the max cape | 32 |
 
