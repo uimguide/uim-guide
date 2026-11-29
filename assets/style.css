@@ -918,12 +918,20 @@ body{font-size:1rem;line-height:1.65}
 .single .toc-ch{display:block;font:600 0.6875rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin:22px 8px 6px}
 .single .toc-ch:first-of-type{margin-top:8px}
 .single .toc-ch a{color:inherit;text-decoration:none}
-/* wide screens: keep the reading column near the contents instead of floating in the middle */
-@media (min-width:1440px){
-  .main>.chapter,.main>.chapnav,.main>.site-footer,.single .main>.hero{margin-left:clamp(24px,6vw,96px);margin-right:auto}
-}
 /* the skip link sits off-screen until focused; hide its shadow so it doesn't smudge the top corner */
 .skip:not(:focus){box-shadow:none;border-color:transparent}
-/* wide screens: let dense tables use some of the free space to the right */
-@media (min-width:1440px){.tbl{width:52rem;max-width:calc(100cqw - 120px)}}
 .toc-sec summary a.active{background:transparent}
+/* wide screens: keep the column centred and let it grow with the screen; the type grows with it so lines stay under about 100 characters */
+@media (min-width:1440px){
+  :root{--measure:48rem;--wide:48rem}
+  body{font-size:1.0625rem}
+  .tbl{width:auto;margin-left:-3rem;margin-right:-3rem}
+}
+@media (min-width:1800px){
+  :root{--measure:54rem;--wide:54rem}
+  body{font-size:1.1875rem}
+}
+@media (min-width:2400px){
+  :root{--measure:62rem;--wide:62rem}
+  body{font-size:1.3125rem}
+}
