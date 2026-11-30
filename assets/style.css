@@ -900,8 +900,7 @@ button.danger:hover,#reset.armed:hover{background:color-mix(in srgb,var(--danger
 }
 /* ---------- 13. Local adjustments ---------- */
 /* readable line length (about 80 characters) and a 16px body */
-:root{--measure:40rem;--wide:40rem;--muted:#63636b;--accent-2:#8a5a0e;--link:#8a5a0e}
-:root[data-theme="dark"]{--muted:#8791a3;--accent-2:#e2b254;--link:#e2b254}
+:root{--measure:40rem;--wide:40rem}
 body{font-size:1rem;line-height:1.65}
 /* keep sidebar text aligned whether or not a section has sub-items */
 .toc-sec:has(> ul:empty) summary{padding-left:20px}
