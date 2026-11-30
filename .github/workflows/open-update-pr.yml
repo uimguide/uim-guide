@@ -14,7 +14,7 @@ jobs:
   open-pr:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Open the pull request if there isn't one
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
