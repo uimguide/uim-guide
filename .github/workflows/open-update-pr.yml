@@ -1,0 +1,30 @@
+# Opens a pull request into main for every pushed branch named update-*.
+# The PR title is the branch's last commit subject and the body its message.
+name: Open update PR
+
+on:
+  push:
+    branches: ['update-*']
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Open the pull request if there isn't one
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          open=$(gh pr list --head "$BRANCH" --state open --json number --jq 'length')
+          if [ "$open" != "0" ]; then
+            echo "A pull request for $BRANCH is already open."
+            exit 0
+          fi
+          git log -1 --format=%B > body.md
+          gh pr create --base main --head "$BRANCH" \
+            --title "$(git log -1 --format=%s)" --body-file body.md
