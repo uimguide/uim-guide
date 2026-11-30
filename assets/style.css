@@ -5,26 +5,26 @@
 :root{
   color-scheme:light;
   /* warm parchment surfaces */
-  --bg:#f5eedc;
-  --side:#ece2c8;
-  --surface:#fffaee;
-  --sunken:#efe6cf;
-  --elevated:#fffcf4;
-  --topbar-bg:rgba(245,238,220,.9);
+  --bg:#ede3c8;
+  --side:#e3d6b5;
+  --surface:#faf3e1;
+  --sunken:#e6dbbe;
+  --elevated:#fcf6e7;
+  --topbar-bg:rgba(237,227,200,.92);
 
   /* subtle hairline borders */
-  --border:#e2d5b5;
-  --border-strong:#cfbe96;
-  --control:#b8a57c;
+  --border:#d8c8a1;
+  --border-strong:#c4af86;
+  --control:#a8926a;
   --rule:#b88224;
 
   /* typography colors */
   --text:#2e2617;
   --text-strong:#1f190e;
-  --muted:#6a5a3d;
+  --muted:#5f4f34;
   --accent:#1f190e;
-  --accent-2:#8a560a;
-  --link:#8a560a;
+  --accent-2:#784a06;
+  --link:#784a06;
 
   /* semantic status */
   --success:#2f6b14;
@@ -53,7 +53,7 @@
   --on-primary:#fff8e8;
   --current:#b88224;
   --on-current:#ffffff;
-  --hover:rgba(80,55,15,.06);
+  --hover:rgba(80,55,15,.07);
   --mark:#f0dc9a;
   --focus:#b88224;
 
