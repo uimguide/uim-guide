@@ -4,62 +4,62 @@
 /* ---------- 1. Tokens ---------- */
 :root{
   color-scheme:light;
-  /* clean neutral surfaces */
-  --bg:#fafafa;
-  --side:#f4f4f5;
-  --surface:#ffffff;
-  --sunken:#f4f4f5;
-  --elevated:#ffffff;
-  --topbar-bg:rgba(255,255,255,.88);
+  /* warm parchment surfaces */
+  --bg:#f5eedc;
+  --side:#ece2c8;
+  --surface:#fffaee;
+  --sunken:#efe6cf;
+  --elevated:#fffcf4;
+  --topbar-bg:rgba(245,238,220,.9);
 
   /* subtle hairline borders */
-  --border:#e4e4e7;
-  --border-strong:#d4d4d8;
-  --control:#d4d4d8;
+  --border:#e2d5b5;
+  --border-strong:#cfbe96;
+  --control:#b8a57c;
   --rule:#b88224;
 
   /* typography colors */
-  --text:#27272a;
-  --text-strong:#09090b;
-  --muted:#71717a;
-  --accent:#09090b;
-  --accent-2:#9a6510;
-  --link:#9a6510;
+  --text:#2e2617;
+  --text-strong:#1f190e;
+  --muted:#6a5a3d;
+  --accent:#1f190e;
+  --accent-2:#8a560a;
+  --link:#8a560a;
 
   /* semantic status */
-  --success:#15803d;
-  --success-bg:#f0fdf4;
-  --success-line:#bbf7d0;
-  --success-mark:#16a34a;
+  --success:#2f6b14;
+  --success-bg:#e9efd7;
+  --success-line:#c9dba8;
+  --success-mark:#3f8a1c;
 
-  --danger:#b91c1c;
-  --danger-bg:#fef2f2;
-  --danger-line:#fecaca;
-  --danger-mark:#dc2626;
-  --danger-solid:#dc2626;
+  --danger:#9e2d18;
+  --danger-bg:#f8e3d8;
+  --danger-line:#e8bfa9;
+  --danger-mark:#c2361c;
+  --danger-solid:#b9301c;
 
-  --info:#1d4ed8;
-  --info-bg:#eff6ff;
-  --info-line:#bfdbfe;
-  --info-mark:#2563eb;
+  --info:#2a5282;
+  --info-bg:#e6ecf0;
+  --info-line:#c3d2e0;
+  --info-mark:#3a6aa8;
 
-  --warning:#a16207;
-  --warning-bg:#fefce8;
-  --warning-line:#fef08a;
+  --warning:#7f4c00;
+  --warning-bg:#f7e9c6;
+  --warning-line:#e9cf8c;
 
   /* interactive */
-  --primary:#18181b;
-  --primary-hover:#27272a;
-  --on-primary:#ffffff;
+  --primary:#2e2617;
+  --primary-hover:#463a24;
+  --on-primary:#fff8e8;
   --current:#b88224;
   --on-current:#ffffff;
-  --hover:rgba(24,24,27,.045);
-  --mark:#fef08a;
+  --hover:rgba(80,55,15,.06);
+  --mark:#f0dc9a;
   --focus:#b88224;
 
-  --shadow-sm:0 1px 2px rgba(9,9,11,.05);
-  --shadow:0 1px 3px rgba(9,9,11,.06),0 6px 16px rgba(9,9,11,.04);
-  --shadow-pop:0 12px 32px rgba(9,9,11,.14),0 2px 6px rgba(9,9,11,.06);
+  --shadow-sm:0 1px 2px rgba(60,40,10,.06);
+  --shadow:0 1px 3px rgba(60,40,10,.07),0 6px 16px rgba(60,40,10,.05);
+  --shadow-pop:0 12px 32px rgba(60,40,10,.16),0 2px 6px rgba(60,40,10,.07);
 
   /* type & layout */
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
