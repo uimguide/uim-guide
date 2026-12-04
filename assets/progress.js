@@ -11,7 +11,7 @@
       var m=id.match(/^([^-]+)-[cx]\d+-(.*)$/);
       if(m){var k=m[1]+'|'+m[2]; (bySlug[k]=bySlug[k]||[]).push(id);}
     });
-    var REN={'ch3|uim-gold-to-86-smithing': 'ch3|smithing-to-86-at-the-giants', 'ch3|falador-and-kandarin-elite-d': 'ch3|the-falador-elite-diary', 'ch4|potions-to-99': 'ch4|mastering-mixology-to-99', 'ch4|smithing-to-99-with-uim-gold': 'ch4|smithing-to-99-at-the-giants'};
+    var REN={'ch1|lyra-s-onions-the-marigolds-': 'ch1|lyra-s-onions-and-the-marigo', 'ch3|uim-gold-to-86-smithing': 'ch3|smithing-to-86-at-the-giants', 'ch3|falador-and-kandarin-elite-d': 'ch3|the-falador-elite-diary', 'ch4|potions-to-99': 'ch4|mastering-mixology-to-99', 'ch4|smithing-to-99-with-uim-gold': 'ch4|smithing-to-99-at-the-giants'};
     var used={};
     function num(x){var m=x.match(/-[cx](\d+)-/); return m?+m[1]:0;}
     done.forEach(function(id){if(ids[id]){used[id]=1;}});
